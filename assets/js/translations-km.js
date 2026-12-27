@@ -1,5 +1,5 @@
 const KH={
-"See my work":"មើលស្នាដៃរបស់ខ្ញុំ","Open to web development internships":"កំពុងស្វែងរកកម្មសិក្សាផ្នែកអភិវឌ្ឍន៍គេហទំព័រ","Web developer in training":"អ្នកអភិវឌ្ឍគេហទំព័រកំពុងហ្វឹកហាត់",
+"See my work":"មើលស្នាដៃរបស់ខ្ញុំ","Web developer in training":"អ្នកអភិវឌ្ឍគេហទំព័រកំពុងហ្វឹកហាត់",
 "Expected graduation":"ឆ្នាំរំពឹងថានឹងបញ្ចប់","Based in":"រស់នៅ","Speaks":"និយាយភាសា","Featured":"លេចធ្លោ","More projects":"គម្រោងផ្សេងទៀត",
 "Timeline":"ពេលវេលា","Bachelor of IT":"បរិញ្ញាបត្រព័ត៌មានវិទ្យា","High school":"វិទ្យាល័យ","Let's build something together":"តោះបង្កើតអ្វីមួយជាមួយគ្នា",
 "Coming soon":"នឹងមកដល់ឆាប់ៗ","Send me your next project and it goes here.":"ផ្ញើគម្រោងបន្ទាប់របស់អ្នកមក វានឹងបង្ហាញនៅទីនេះ។",
