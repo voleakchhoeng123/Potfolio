@@ -13,8 +13,9 @@ tb.addEventListener("click",()=>{st=isDark()?"light":"dark";try{localStorage.set
 new MutationObserver(showT).observe(root,{attributes:true,attributeFilter:["data-theme"]});
 mq.addEventListener("change",showT);
 showT();
-const f={t:"Web login",img:"assets/images/web-login-project.jpg",p:"People need a safe way to create an account and sign in to a website.",r:"Solo project: I designed and built the whole thing, front end and back end.",res:"A working login system with sign up, remember me, one-hour password reset links by email, hashed passwords and Google sign-in.",tags:["HTML/CSS","JavaScript","PHP","MySQL"]};
-document.getElementById('projects').innerHTML=`<article class="feat"><div class="shot"><img src="${f.img}" alt="Screenshot of the Web login project" loading="lazy" width="1200" height="682"></div><div class="info"><span class="tag">Featured</span><h3>${f.t}</h3><dl><div><dt>Problem</dt><dd>${f.p}</dd></div><div><dt>Role</dt><dd>${f.r}</dd></div><div><dt>Result</dt><dd>${f.res}</dd></div></dl><div class="chips">${f.tags.map(g=>`<span>${g}</span>`).join('')}</div></div></article>`;
+// To show a screenshot, add the file and set img to "assets/images/web-login-project.jpg"
+const f={t:"Web login",img:"",p:"People need a safe way to create an account and sign in to a website.",r:"Solo project: I designed and built the whole thing, front end and back end.",res:"A working login system with sign up, remember me, one-hour password reset links by email, hashed passwords and Google sign-in.",tags:["HTML/CSS","JavaScript","PHP","MySQL"]};
+document.getElementById('projects').innerHTML=`<article class="feat${f.img?"":" noimg"}">${f.img?`<div class="shot"><img src="${f.img}" alt="Screenshot of the Web login project" loading="lazy" width="1200" height="682"></div>`:""}<div class="info"><span class="tag">Featured</span><h3>${f.t}</h3><dl><div><dt>Problem</dt><dd>${f.p}</dd></div><div><dt>Role</dt><dd>${f.r}</dd></div><div><dt>Result</dt><dd>${f.res}</dd></div></dl><div class="chips">${f.tags.map(g=>`<span>${g}</span>`).join('')}</div></div></article>`;
 
 const skills=[
 {h:"Front end",s:["HTML","CSS","JavaScript","Responsive design"]},

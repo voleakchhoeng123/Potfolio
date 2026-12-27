@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript. No build step and nothing to install.
 - `assets/js/main.js`: project and skills lists, menu, light/dark switch and language switch
 - `assets/js/translations-km.js`: Khmer translations
 - `assets/images/profile-photo.jpg`: portrait photo
-- `assets/images/web-login-project.jpg`: Web login project screenshot
+- `assets/images/web-login-project.jpg`: Web login project screenshot (not added yet; see the note in `assets/js/main.js`)
 
 ## How to open
 
