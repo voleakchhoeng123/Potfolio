@@ -1,4 +1,5 @@
 const KH={
+"AI tools":"ឧបករណ៍ AI","Prompt writing":"ការសរសេរ Prompt","AI-assisted coding":"ការសរសេរកូដដោយមានជំនួយពី AI",
 "See my work":"មើលស្នាដៃរបស់ខ្ញុំ","Web developer in training":"អ្នកអភិវឌ្ឍគេហទំព័រកំពុងហ្វឹកហាត់",
 "Expected graduation":"ឆ្នាំរំពឹងថានឹងបញ្ចប់","Based in":"រស់នៅ","Speaks":"និយាយភាសា","Featured":"លេចធ្លោ","More projects":"គម្រោងផ្សេងទៀត",
 "Timeline":"ពេលវេលា","Bachelor of IT":"បរិញ្ញាបត្រព័ត៌មានវិទ្យា","High school":"វិទ្យាល័យ","Let's build something together":"តោះបង្កើតអ្វីមួយជាមួយគ្នា",

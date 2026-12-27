@@ -21,7 +21,8 @@ const skills=[
 {h:"Front end",s:["HTML","CSS","JavaScript","Responsive design"]},
 {h:"Back end",s:["PHP","Sessions & login","Password hashing","Email password reset"]},
 {h:"Database",s:["MySQL","SQL queries","Database design"]},
-{h:"Tools",s:["Git","GitHub","Google sign-in"]}
+{h:"Tools",s:["Git","GitHub","Google sign-in"]},
+{h:"AI tools",s:["Claude Code","Prompt writing","AI-assisted coding"]}
 ];
 document.getElementById('skillgrid').innerHTML=skills.map(x=>`<section><h3>${x.h}</h3><ul>${x.s.map(s=>`<li>${s}</li>`).join('')}</ul></section>`).join('');
 
