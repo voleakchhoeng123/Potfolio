@@ -19,7 +19,7 @@ const KH={
 "IT student, Royal University of Phnom Penh":"និស្សិតផ្នែកព័ត៌មានវិទ្យា សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ",
 "I study Information Technology at RUPP and build web applications, from the screens people use to the database behind them. I am looking for an internship where I can help build real web products and keep learning from an experienced team.":"ខ្ញុំកំពុងសិក្សាផ្នែកព័ត៌មានវិទ្យានៅ RUPP ហើយបង្កើតកម្មវិធីគេហទំព័រ ចាប់ពីអេក្រង់ដែលអ្នកប្រើប្រាស់ឃើញ រហូតដល់មូលដ្ឋានទិន្នន័យនៅពីក្រោយ។ ខ្ញុំកំពុងស្វែងរកកម្មសិក្សា ដែលខ្ញុំអាចចូលរួមបង្កើតផលិតផលគេហទំព័រពិតប្រាកដ និងបន្តរៀនពីក្រុមការងារដែលមានបទពិសោធន៍។",
 "Edit with your own focus":"កែតាមចំណាប់អារម្មណ៍របស់អ្នក",
-"See my projects":"មើលគម្រោងរបស់ខ្ញុំ","Email me":"ផ្ញើអ៊ីមែលមកខ្ញុំ",
+"See my projects":"មើលគម្រោងរបស់ខ្ញុំ","Contact me via Telegram":"ទាក់ទងខ្ញុំតាម Telegram",
 "University":"សាកលវិទ្យាល័យ","Information Technology":"ព័ត៌មានវិទ្យា","Major":"ជំនាញសិក្សា","Phnom Penh":"ភ្នំពេញ","Cambodia":"កម្ពុជា",
 "Featured project":"គម្រោងលេចធ្លោ",
 "Each project shows the problem, my role, the tools I used and the result.":"គម្រោងនីមួយៗបង្ហាញពីបញ្ហា តួនាទីរបស់ខ្ញុំ ឧបករណ៍ដែលខ្ញុំបានប្រើ និងលទ្ធផល។",
